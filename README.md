@@ -103,11 +103,11 @@ The actual RPM gradually decreases towards zero through the first-order response
 
 ## 5. ROS 2 Topics
 
-| Topic | Message Type | Direction | Description |
-|---|---|---|---|
-| `/cmd_vel` | `geometry_msgs/msg/Twist` | Subscriber | Receives velocity commands |
-| `/motor_rpm/target` | `std_msgs/msg/Float32` | Publisher | Publishes target RPM |
-| `/motor_rpm/actual` | `std_msgs/msg/Float32` | Publisher | Publishes simulated actual RPM |
+| Topic | Message Type | Description |
+|---|---|---|
+| `/cmd_vel` | `geometry_msgs/msg/Twist` | Receives velocity commands |
+| `/motor_rpm/target` | `std_msgs/msg/Float32` |  Publishes target RPM |
+| `/motor_rpm/actual` | `std_msgs/msg/Float32` | Publishes simulated actual RPM |
 
 The simulator uses the `linear.x` field of the Twist message.
 
